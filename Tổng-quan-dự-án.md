@@ -2,7 +2,7 @@
 *BKMindCare* - Ứng dụng hỗ trợ tâm lý cho sinh viên Trường Đại học Bách khoa - ĐHQG TP.HCM
 ## 💡 Slogan
 *Your Mind, Our Care*
-## Mục đích
+## 🌟 Mục đích
 - Giúp sinh viên dễ dàng tiếp cận sự trợ giúp tinh thần khi gặp căng thẳng, lo âu hoặc áp lực học tập.
 - Cung cấp kênh hỗ trợ sinh viên nhanh chóng, bảo mật.
 - Giúp tăng khả năng liên kết tư vấn giữa nhà trường và sinh viên, tăng chất lượng hoạt động cho chương trình hỗ trợ tâm lý nhà trường.
