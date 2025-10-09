@@ -28,7 +28,7 @@ Dự án hướng tới việc **xây dựng một môi trường ẩn danh, b�
 
 | Mục | Nội dung chính | Liên kết |
 |-----|----------------|----------|
-| 📘 [Project Overview](./Overview.md) | Giới thiệu ý tưởng, mục tiêu và giá trị cốt lõi | [Xem chi tiết ›](./Overview.md) |
+| 📘 [Project Overview](./.md) | Giới thiệu ý tưởng, mục tiêu và giá trị cốt lõi | [Xem chi tiết ›](./Overview.md) |
 | 💡 [Market Research](./SWOT-Analysis.md) | Điểm mạnh, điểm yếu, cơ hội và thách thức của BKMindCare | [Xem chi tiết ›](./SWOT-Analysis.md) |
 | 🧩 [Bussiness Canvas](./Bussiness-Canvas.md) | Liệt kê các phương pháp đánh giá và giá trị mà dự án mang lại | [Xem chi tiết ›](./SWOT-Analysis.md) |
 | ⚙️ [MVP Features](./MVP-Features.md) | Các chức năng cốt lõi, được sắp xếp theo Impact–Effort Matrix | [Xem chi tiết ›](./MVP-Features.md) |
