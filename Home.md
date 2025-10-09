@@ -28,11 +28,11 @@ Dự án hướng tới việc **xây dựng một môi trường ẩn danh, b�
 
 | Mục | Nội dung chính | Liên kết |
 |-----|----------------|----------|
-| 📘 [Project Overview](./1.-Project-Overview.md) | Giới thiệu ý tưởng, mục tiêu và giá trị cốt lõi | [Xem chi tiết ›](./Overview.md) |
-| 💡 [Market Research](./SWOT-Analysis.md) | Điểm mạnh, điểm yếu, cơ hội và thách thức của BKMindCare | [Xem chi tiết ›](./SWOT-Analysis.md) |
-| 🧩 [Bussiness Canvas](./Bussiness-Canvas.md) | Liệt kê các phương pháp đánh giá và giá trị mà dự án mang lại | [Xem chi tiết ›](./SWOT-Analysis.md) |
-| ⚙️ [MVP Features](./MVP-Features.md) | Các chức năng cốt lõi, được sắp xếp theo Impact–Effort Matrix | [Xem chi tiết ›](./MVP-Features.md) |
-| 🔄 [User Flow](./User-Flow.md) | Mô tả chi tiết luồng người dùng và sơ đồ minh họa | [Xem chi tiết ›](./User-Flow.md) |
+| 📘 [Project Overview](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/1.-Project-Overview) | Giới thiệu ý tưởng, mục tiêu và giá trị cốt lõi | [Xem chi tiết ›](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/1.-Project-Overview) |
+| 💡 [Market Research](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/2.-Market-Research) | Điểm mạnh, điểm yếu, cơ hội và thách thức của BKMindCare | [Xem chi tiết ›](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/2.-Market-Research) |
+| 🧩 [Bussiness Canvas](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/3.-Business-Model-Canvas) | Liệt kê các phương pháp đánh giá và giá trị mà dự án mang lại | [Xem chi tiết ›](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/3.-Business-Model-Canvas) |
+| ⚙️ [MVP Features](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/4.-MVP-Features) | Các chức năng cốt lõi, được sắp xếp theo Impact–Effort Matrix | [Xem chi tiết ›](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/4.-MVP-Features) |
+| 🔄 [User Flow](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/5.-User-Flow) | Mô tả chi tiết luồng người dùng và sơ đồ minh họa | [Xem chi tiết ›](https://github.com/L02-Manifest-Team/BKMindCare-App/wiki/5.-User-Flow) |
 
 ---
 
