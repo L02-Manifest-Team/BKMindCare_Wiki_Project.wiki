@@ -2,6 +2,13 @@
 
 > “Một không gian an toàn – nơi sinh viên có thể lắng nghe, chia sẻ và được thấu hiểu.”
 
+## Team members
+| Name               | Student ID |
+|--------------------|------------|
+| Nguyễn Ngọc Trúc Quỳnh       | 2312912            |
+| Trần Nguyễn Phú Nghĩa        | 2312284           |
+| Đặng Thị Thúy Vi           |   2313877        |
+| Huỳnh Minh Tiến    | 2313425          |
 ---
 
 ## 🌟 Giới thiệu
