@@ -26,8 +26,8 @@ Dự án hướng tới việc **xây dựng một môi trường ẩn danh, b�
 
 - **Giảm áp lực tâm lý** trong học tập và cuộc sống sinh viên.  
 - **Tăng khả năng kết nối** giữa sinh viên – chuyên gia – nhà trường.  
-- **Xây dựng cộng đồng hỗ trợ tinh thần** trong khuôn viên đại học.  
-- **Đưa công nghệ AI** vào quá trình phản hồi, đánh giá cảm xúc, gợi ý chuyên gia.
+- **Hỗ trợ chuyên gia tâm lý** quản lý hiệu quả hoạt động tư vấn
+- **Tăng tính liên tục và chủ động** trong chăm sóc sức khỏe tinh thần
 
 ---
 
@@ -45,7 +45,7 @@ Dự án hướng tới việc **xây dựng một môi trường ẩn danh, b�
 
 ## 💬 Thông điệp
 
-> “Chúng tôi tin rằng sức khỏe tinh thần cần được quan tâm đúng mức như thể chất.  
+> “Chúng em tin rằng sức khỏe tinh thần cần được quan tâm đúng mức như thể chất.  
 BKMindCare không chỉ là một ứng dụng, mà là **một người bạn đồng hành** – cùng sinh viên vượt qua áp lực, tìm lại sự cân bằng trong cuộc sống học đường.”
 
 
